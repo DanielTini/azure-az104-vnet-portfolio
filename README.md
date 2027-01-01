@@ -40,13 +40,14 @@ Both VNets are deployed with private endpoint network policies disabled on their
 ## Repository structure
 
 ```
-azure-vnet-portfolio/
+azure-az104-vnet-portfolio/
 ├── CoreServicesVnet/
 │   ├── CoreServicesVnet_template.json
 │   └── CoreServicesVnet_parameters.json
 ├── ManufacturingVnet/
 │   ├── ManufacturingVnet_template.json
 │   └── ManufacturingVnet_parameters.json
+├── LICENSE
 └── README.md
 ```
 
@@ -87,7 +88,7 @@ This repo captures Tasks 1–2 of the lab as IaC. The obvious next steps, in ord
 
 ## Background
 
-I'm a Level 1 Technical Support Engineer working toward a CloudOps-focused role, and this repo is part of building hands-on Azure networking experience alongside AZ-104 study. See my other repos for related work.
+I work in technical support and am building toward a CloudOps-focused role; this repo is part of building hands-on Azure networking experience alongside AZ-104 study. See my other repos for related work.
 
 ## License
 
